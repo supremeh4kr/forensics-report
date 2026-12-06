@@ -2,7 +2,7 @@
 
 Notre Dame Stadium Robbery Conspiracy — Digital Forensics Investigation (Case No. 2026-0510)  
 
-A 73-page digital forensics examination investigating a fictional coordinated robbery conspiracy targeting Notre Dame Stadium between June 1, 2020, and February 18, 2021, across three suspects ("Orion," "Andromeda," and "Cassiopeia"). The report correlates artifacts from computer, mobile, cloud, and removable storage sources to establish event sequences, alias attribution, and operational intent.
+A 72-page digital forensics examination investigating a fictional coordinated robbery conspiracy targeting Notre Dame Stadium between June 1, 2020, and February 18, 2021, across three suspects ("Orion," "Andromeda," and "Cassiopeia"). The report correlates artifacts from computer, mobile, cloud, and removable storage sources to establish event sequences, alias attribution, and operational intent.
 
 Timeline & Activity Spikes: Reconstructed multi-month activity in Magnet AXIOM Timeline, highlighting a major planning spike on August 27, 2020.
 
